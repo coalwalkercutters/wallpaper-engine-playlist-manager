@@ -1,0 +1,16 @@
+wallpaper-engine
+wallpaper-engine-windows
+wallpaper-engine-offline
+wallpaper-engine-tool
+playlist-manager
+wallpapers
+wallpaper-engine-save-editor
+wallpaper-engine-config-editor
+wallpaper-engine-profile-manager
+wallpaper-engine-playlist-manager
+wallpaper-engine-playlists
+wallpaper-engine-tags
+wallpaper-engine-import-export
+wallpaper-engine-bulk-operations
+wallpaper-engine-saved-profiles
+wallpaper-engine-quick-restore
